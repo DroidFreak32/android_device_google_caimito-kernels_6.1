@@ -1,6 +1,7 @@
 kernel/arch/arm64/geniezone/gzvm.ko
 kernel/kernel/kheaders.ko
 kernel/mm/zsmalloc.ko
+kernel/fs/ntfs3/ntfs3.ko
 kernel/lib/crypto/libarc4.ko
 kernel/drivers/block/zram/zram.ko
 kernel/drivers/net/mii.ko
